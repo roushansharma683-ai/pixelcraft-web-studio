@@ -52,21 +52,21 @@ function App() {
 
       <section className="closing"><div className="wrap closing-inner"><div className="eyebrow">READY WHEN YOU ARE</div><h2>Let's build something<br /><span className="gradient">worth clicking.</span></h2><p>Tell us a little about your business. We'll help you figure out the right next step.</p><a className="button primary" href={`https://wa.me/${phone}?text=${message}`} target="_blank" rel="noreferrer">Chat on WhatsApp ↗</a></div></section>
       <section className="founder-section" id="about">
-  <div className="founder-image">
-    <img src="/founder.jpg" alt="Roushan Kumar" />
-  </div>
+        <div className="founder-image">
+          <img src="/founder.webp" alt="Roushan Kumar" />
+        </div>
 
-  <div className="founder-content">
-    <p>MEET THE FOUNDER</p>
-    <h2>Roushan Kumar</h2>
-    <h3>Founder & Developer</h3>
-    <p>
-      I'm Roushan, founder of PixelCraft Web Studio.
-      I create modern, responsive websites that help
-      businesses grow their online presence.
-    </p>
-  </div>
-</section>
+        <div className="founder-content">
+          <p>MEET THE FOUNDER</p>
+          <h2>Roushan Kumar</h2>
+          <h3>Founder & Developer</h3>
+          <p>
+            I'm Roushan, founder of PixelCraft Web Studio.
+            I create modern, responsive websites that help
+            businesses grow their online presence.
+          </p>
+        </div>
+      </section>
       <footer className="footer wrap"><a className="brand" href="#"><span className="brand-mark">P</span> PixelCraft<span className="muted">.studio</span></a><span>© {new Date().getFullYear()} PixelCraft Web Studio</span><a href={`https://wa.me/${phone}`} target="_blank" rel="noreferrer">WhatsApp ↗</a></footer>
     </main>
   )
