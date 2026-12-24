@@ -53,7 +53,7 @@ function App() {
       <section className="closing"><div className="wrap closing-inner"><div className="eyebrow">READY WHEN YOU ARE</div><h2>Let's build something<br /><span className="gradient">worth clicking.</span></h2><p>Tell us a little about your business. We'll help you figure out the right next step.</p><a className="button primary" href={`https://wa.me/${phone}?text=${message}`} target="_blank" rel="noreferrer">Chat on WhatsApp ↗</a></div></section>
       <section className="founder-section" id="about">
         <div className="founder-image">
-          <img src="/founder.webp" alt="Roushan Kumar" />
+          <img src="/founder.webp.jpg" alt="Roushan Kumar" />
         </div>
 
         <div className="founder-content">
