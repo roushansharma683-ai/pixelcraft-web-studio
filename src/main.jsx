@@ -1,7 +1,10 @@
 import React from 'react'
 import { createRoot } from 'react-dom/client'
 import './style.css'
-
+<div className="creator-credit">
+  Designed & Developed by <strong>Rouhan Kumar</strong>
+  <span>Founder & Developer — PixelCraft Web Studio</span>
+</div>
 const phone = '917848003296'
 const services = [
   ['✦', 'Business websites', 'A polished website that explains what you offer and builds trust.'],
