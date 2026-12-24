@@ -1,10 +1,6 @@
 import React from 'react'
 import { createRoot } from 'react-dom/client'
 import './style.css'
-<div className="creator-credit">
-  Designed & Developed by <strong>Roushan Kumar</strong>
-  <span>Founder & Developer — PixelCraft Web Studio</span>
-</div>
 const phone = '917848003296'
 const services = [
   ['✦', 'Business websites', 'A polished website that explains what you offer and builds trust.'],
@@ -55,6 +51,10 @@ function App() {
       </section>
 
       <section className="closing"><div className="wrap closing-inner"><div className="eyebrow">READY WHEN YOU ARE</div><h2>Let's build something<br /><span className="gradient">worth clicking.</span></h2><p>Tell us a little about your business. We'll help you figure out the right next step.</p><a className="button primary" href={`https://wa.me/${phone}?text=${message}`} target="_blank" rel="noreferrer">Chat on WhatsApp ↗</a></div></section>
+      <div className="creator-credit">
+        Designed & Developed by <strong>Roushan Kumar</strong>
+        <span>Founder & Developer — PixelCraft Web Studio</span>
+      </div>
       <footer className="footer wrap"><a className="brand" href="#"><span className="brand-mark">P</span> PixelCraft<span className="muted">.studio</span></a><span>© {new Date().getFullYear()} PixelCraft Web Studio</span><a href={`https://wa.me/${phone}`} target="_blank" rel="noreferrer">WhatsApp ↗</a></footer>
     </main>
   )
