@@ -610,21 +610,37 @@ a {
     }
 }
 
-.creator-credit {
-    text-align: center;
-    margin-top: 25px;
-    padding: 20px;
-    border-top: 1px solid #333;
-    color: #aaa;
-    font-size: 13px;
+.founder-section {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 70px 8%;
 }
 
-.creator-credit strong {
-    color: #c4b5fd;
+.founder-image img {
+    width: 280px;
+    height: 350px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 20px;
 }
 
-.creator-credit span {
-    display: block;
-    margin-top: 6px;
-    font-size: 12px;
+.founder-content h2 {
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.founder-content h3 {
+    color: #a78bfa;
+}
+
+.founder-content p {
+    line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+    .founder-section {
+        flex-direction: column;
+        text-align: center;
+    }
 }
