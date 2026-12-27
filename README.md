@@ -30,6 +30,5 @@ The WhatsApp button is set to `+91 78480 03296`. To change it, edit the `phone` 
 ## Before publishing
 
 - Replace the contact number if needed.
--[EMAIL_ADDRESS]- roushansharma682@gmail.com
-- Replace the illustrative bakery concept with real client work only when you have permission.
+-[EMAIL_ADDRESS]- roushansharma682@gmail.com- Replace the illustrative bakery concept with real client work only when you have permission.
 - Package prices are editable in `src/main.jsx`.

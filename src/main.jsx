@@ -13,9 +13,9 @@ const services = [
   ['⌘', 'Website updates', 'Keep your business information, photos and offers up to date.']
 ]
 const plans = [
-  ['Starter', '₹2,999', 'A clean one-page website', ['Mobile-friendly design', 'About and services section', 'WhatsApp contact button']],
-  ['Growth', '₹5,999', 'More room to showcase your business', ['Up to 5 sections/pages', 'Gallery or menu section', 'Enquiry form and WhatsApp']],
-  ['Custom', '₹9,999+', 'A tailored website for your needs', ['Custom features', 'Expanded pages and content', 'Project-based quotation']]
+  ['Starter', '₹7,999', 'A clean one-page website', ['Mobile-friendly design', 'About and services section', 'WhatsApp contact button']],
+  ['Growth', '₹11,999', 'More room to showcase your business', ['Up to 5 sections/pages', 'Gallery or menu section', 'Enquiry form and WhatsApp']],
+  ['Custom', '₹16,999+', 'A tailored website for your needs', ['Custom features', 'Expanded pages and content', 'Project-based quotation']]
 ]
 const steps = [
   ['01', 'Share your idea', 'Tell us about your business, goals and the customers you want to reach.'],
@@ -71,7 +71,6 @@ function App() {
         </div>
         <a className="nav-cta" href={whatsapp} target="_blank" rel="noreferrer">Let's talk ↗</a>
       </nav>
-
       <section className="hero wrap">
         <div className="hero-copy-wrap">
           <div className="eyebrow"><span className="dot"></span> WEB DESIGN FOR AMBITIOUS LOCAL BUSINESSES</div>
